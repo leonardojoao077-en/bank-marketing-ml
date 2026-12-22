@@ -1,0 +1,19 @@
+from sklearn.compose import ColumnTransformer, make_column_selector
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import cross_val_predict
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+from split import X_train, y_train
+
+preparar = ColumnTransformer([
+    ("numeros", StandardScaler(), make_column_selector(dtype_include="number")),
+    ("texto", OneHotEncoder(handle_unknown="ignore"), make_column_selector(dtype_exclude="number")),
+])
+modelo = make_pipeline(preparar, LogisticRegression(max_iter=1000))
+
+notas = cross_val_predict(modelo, X_train, y_train, cv=5, method="predict_proba")[:, 1]
+
+n = int(len(y_train) * 0.2)
+melhores = notas.argsort()[-n:]
+encontrados = y_train.iloc[melhores].sum() / y_train.sum()
+print("Interessados encontrados ligando a 20%:", encontrados)
