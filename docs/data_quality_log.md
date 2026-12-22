@@ -17,3 +17,7 @@
 - Problem: one client was called 63 times. The average is 3.
 - Decision: keep them.
 - Why: It is rare, but it is possible for a bank to call a client many times.
+## duration (data leakage)
+- Problem: the call duration is only known after the call.
+- Decision: remove this column from the model.
+- Why: The bank must decide who to call before calling. Using duration would be cheating.
