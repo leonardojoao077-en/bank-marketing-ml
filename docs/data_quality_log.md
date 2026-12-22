@@ -9,3 +9,11 @@
 - Problem: 1,857 clients have "unknown".
 - Decision: keep them.
 - Why: I kept these clients because they are few and the rest of their information is still useful.
+## balance
+- Problem: some values are negative (minimum -8,019).
+- Decision: keep them.
+- Why: A negative balance is possible. It means the client owes money to the bank.
+## campaign
+- Problem: one client was called 63 times. The average is 3.
+- Decision: keep them.
+- Why: It is rare, but it is possible for a bank to call a client many times.
