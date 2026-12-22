@@ -21,3 +21,7 @@
 - Problem: the call duration is only known after the call.
 - Decision: remove this column from the model.
 - Why: The bank must decide who to call before calling. Using duration would be cheating.
+## campaign (data leakage)
+- Problem: the final number of calls is only known after the campaign.
+- Decision: remove this column from the model. Keep all the clients.
+- Why: The bank does not know this number before the first call.
