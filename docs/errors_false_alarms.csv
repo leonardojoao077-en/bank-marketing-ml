@@ -1,0 +1,11 @@
+,age,job,housing,contact,month,poutcome,nota
+41501,37,blue-collar,no,cellular,sep,success,0.847
+41587,50,management,no,cellular,sep,success,0.816
+45068,26,student,no,cellular,oct,success,0.815
+44773,31,management,no,cellular,sep,success,0.812
+40368,73,retired,no,cellular,jun,success,0.803
+33956,45,self-employed,no,cellular,apr,success,0.798
+43908,58,management,no,cellular,jun,success,0.78
+44761,65,unemployed,no,cellular,sep,success,0.777
+42486,41,self-employed,no,cellular,dec,success,0.77
+41495,28,management,no,cellular,sep,success,0.767
