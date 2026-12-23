@@ -22,3 +22,4 @@ tabela["housing"] = X_train["housing"]
 for grupo in ["idade", "housing"]:
     interessados = tabela[tabela["sim"] == 1]
     print(interessados.groupby(grupo, observed=True)["ligar"].agg(["mean", "count"]).round(3))
+    print(tabela.groupby("idade", observed=True)["ligar"].mean().round(3))
