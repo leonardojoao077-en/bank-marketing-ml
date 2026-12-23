@@ -25,3 +25,12 @@
 - Problem: the final number of calls is only known after the campaign.
 - Decision: remove this column from the model. Keep all the clients.
 - Why: The bank does not know this number before the first call.
+## contact (unknown values)
+- Problem: 13,020 clients have an unknown contact type.
+- Decision: keep the clients and use "unknown" as its own group.
+- Why: They are too many to remove (about 29% of the data).
+
+## job (unknown values)
+- Problem: 288 clients have an unknown job.
+- Decision: keep the clients and use "unknown" as its own group.
+- Why: They are few (less than 1%), and the other information about them is still useful.
